@@ -1,166 +1,92 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00D2FF&center=true&vCenter=true&width=1000&lines=Ibrahim+Nasser+%7C+Flutter+Developer;Clean+Architecture+%7C+BLoC+%7C+Cubit;Mobile+%26+Desktop+Cross-Platform+Apps;Computer+Science+Student+%40+SCU)](https://git.io/typing-svg)
-
 <div align="center">
 
-```
-╔══════════════════════════════════════════════════════════════╗
-║          Flutter Developer  |  Mobile & Desktop Apps         ║
-║   Clean Architecture  •  BLoC/Cubit  •  RESTful APIs         ║
-╚══════════════════════════════════════════════════════════════╝
-```
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=26&pause=1400&color=E58A2B&center=true&vCenter=true&width=920&lines=Ibrahim+Nasser+%E2%80%94+Software+%26+Flutter+Engineer;Co-Founder+%26+Technical+Lead+%40+Mot7km;System+Architecture+%E2%80%A2+Clean+Architecture+%E2%80%A2+CI%2FCD)](https://git.io/typing-svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ibrahim_Nasser-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/ibrahim-Nasser-mobile)
-[![GitHub](https://img.shields.io/badge/GitHub-Ibrahim--nasser0-181717?style=for-the-badge&logo=github)](https://github.com/Ibrahim-nasser0)
-[![Email](https://img.shields.io/badge/Email-12baraka34%40gmail.com-D14836?style=for-the-badge&logo=gmail)](mailto:12baraka34@gmail.com)
-![Location](https://img.shields.io/badge/Location-Ismailia,_Egypt-2ea44f?style=for-the-badge&logo=googlemaps)
+**Computer Science @ Suez Canal University (2027) · Ismailia, Egypt**
+
+`Co-Founder & Technical Lead @ Mot7km` · `Builder @ StudySync` · `Author @ Zad Al-Muslim`
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-ibrahim--nasser.vercel.app-E58A2B?style=for-the-badge&logo=vercel&logoColor=15171E)](https://ibrahim-nasser.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ibrahim_Nasser-15171E?style=for-the-badge&logo=linkedin&logoColor=F5A642)](https://linkedin.com/in/ibrahim-Nasser-mobile)
+[![GitHub](https://img.shields.io/badge/GitHub-Ibrahim--Nasser0-15171E?style=for-the-badge&logo=github&logoColor=F3F4F6)](https://github.com/Ibrahim-nasser0)
+[![Email](https://img.shields.io/badge/Email-12baraka34%40gmail.com-15171E?style=for-the-badge&logo=gmail&logoColor=E58A2B)](mailto:12baraka34@gmail.com)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
-
-```dart
-class IbrahimNasser extends FlutterDeveloper {
-  final String university    = "Suez Canal University — B.Sc. CS (2027)";
-  final String speciality    = "Cross-Platform Mobile & Desktop Apps";
-  final String focus         = "Clean Architecture · BLoC · RESTful APIs";
-  final List<String> architectures  = ["Clean Architecture", "MVVM", "MVC"];
-  final List<String> principles    = ["SOLID", "OOP", "Repository Pattern", "DI"];
-  final String status        = "Open to Opportunities 🚀";
-}
-```
-
-> Detail-oriented Flutter Developer experienced in architecting modular mobile, web, and desktop solutions.  
-> Proficient in Dart and advanced state management with a strong commitment to Clean Code and SOLID principles.
+> **Flutter & Cross-Platform Software Engineer** focused on **end-to-end system architecture** and shipping **offline-first Mobile & Desktop products**. Co-founder leading full-stack technical direction across backend, databases, web, and client applications, with deep hands-on mastery in **Clean Architecture (`BLoC/Cubit`, `get_it`, `dartz`)**, **SQLite / Drift**, and **GitHub Actions CI/CD**.
 
 ---
 
-## 🛠️ Tech Stack
-
-### 📱 Mobile & Desktop Development
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows_Desktop-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-
-### 🧠 State Management
-![BLoC](https://img.shields.io/badge/BLoC-00B4D8?style=for-the-badge&logo=dart&logoColor=white)
-![Cubit](https://img.shields.io/badge/Cubit-0096C7?style=for-the-badge&logo=dart&logoColor=white)
-![Provider](https://img.shields.io/badge/Provider-48CAE4?style=for-the-badge&logo=dart&logoColor=white)
-
-### 🏗️ Architecture & Patterns
-| Pattern | Usage |
-|---|---|
-| Clean Architecture (Feature-Driven) | Primary app structure |
-| MVVM | Desktop & complex UIs |
-| Repository Pattern | Data abstraction layer |
-| Dependency Injection (`get_it`) | Service locator |
-| SOLID Principles | Code quality standard |
-
-### 🌐 Networking & APIs
-![REST API](https://img.shields.io/badge/RESTful_APIs-FF6B35?style=for-the-badge&logo=fastapi&logoColor=white)
-![Dio](https://img.shields.io/badge/Dio_HTTP_Client-764ABC?style=for-the-badge&logo=dart&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-### 🗃️ Databases & Storage
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite_(sqflite)-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![SQL Server](https://img.shields.io/badge/MS_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![SharedPrefs](https://img.shields.io/badge/Shared_Preferences-4CAF50?style=for-the-badge&logo=dart&logoColor=white)
-
-### 💻 Other Languages
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 🔧 Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white)
-
----
-
-## 🚀 Featured Projects
+## Flagship Systems
 
 <table>
 <tr>
-<td colspan="2" valign="top">
-
-### [🌍 Donation Management System (Mobile & Desktop Ecosystem)](https://github.com/Ibrahim-nasser0/donation_management_system_mobile)
-![Flutter](https://img.shields.io/badge/Flutter-Cross_Platform-02569B?style=flat-square&logo=flutter)
-![Clean Arch](https://img.shields.io/badge/Arch-Clean%20Architecture-green?style=flat-square)
-![State](https://img.shields.io/badge/State-BLoC_%7C_Cubit-00B4D8?style=flat-square)
-![UI](https://img.shields.io/badge/UI-Premium_%26_Responsive-purple?style=flat-square)
-![Dio](https://img.shields.io/badge/Network-Dio-764ABC?style=flat-square)
-
-- **Comprehensive Ecosystem:** Features a Premium Mobile App for donors and a robust Desktop Dashboard for admins.
-- **Smart Architecture:** Built with a Pragmatic 2-Layer Clean Architecture For (Mobile & Desktop).
-- **Premium UI/UX:** Integrates interactive credit card payments, parallax scrolling, Lottie animations, and Shimmer loaders.
-- **Advanced Features:** Gamified "Impact Score" for donors, real-time urgent case tracking, and secure data persistence.
-
+<td width="84" align="center" valign="top">
+  <img src="https://github.com/user-attachments/assets/cbee268c-51f3-465c-975b-c0b72b018218" width="68" height="68" alt="Mot7km logo" />
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td valign="top">
 
-### 🍔 Hungry — Food E-Commerce App
-![Flutter](https://img.shields.io/badge/Flutter-Mobile-02569B?style=flat-square&logo=flutter)
-![BLoC](https://img.shields.io/badge/State-BLoC%2FCubit-00B4D8?style=flat-square)
-![Clean Arch](https://img.shields.io/badge/Arch-Clean%20Architecture-green?style=flat-square)
-![Dio](https://img.shields.io/badge/Network-Dio-764ABC?style=flat-square)
+### 1. Mot7km (متحكم) — Multi-Tenant F&B SaaS Platform
+**Role:** `Co-Founder & Technical Lead (System Architecture & Client Engineering)` · `Proprietary (Active)`  
+![Flutter](https://img.shields.io/badge/Flutter-Mobile_%26_Desktop_POS-15171E?style=flat-square&logo=flutter&logoColor=F5A642)
+![Backend](https://img.shields.io/badge/Backend-ASP.NET_Core_%2B_NestJS_%2B_SignalR-15171E?style=flat-square&logo=dotnet&logoColor=E58A2B)
+![Web](https://img.shields.io/badge/Web-Next.js_%2B_TypeScript-15171E?style=flat-square&logo=nextdotjs&logoColor=F3F4F6)
+![Database](https://img.shields.io/badge/Database-PostgreSQL-15171E?style=flat-square&logo=postgresql&logoColor=F5A642)
 
-- Feature-Driven Clean Architecture + SOLID
-- Repository Pattern & `get_it` for DI
-- Full commerce workflow with robust API error handling
-- RESTful API integration with seamless data flow
+Multi-sided restaurant and café control ecosystem uniting an owner web dashboard, customer QR digital menu, and cross-platform operations apps into one connected platform.
 
-</td>
-<td width="50%" valign="top">
-
-### 📚 Bookly — E-Book Store
-![Flutter](https://img.shields.io/badge/Flutter-Mobile-02569B?style=flat-square&logo=flutter)
-![BLoC](https://img.shields.io/badge/State-BLoC-00B4D8?style=flat-square)
-![MVVM](https://img.shields.io/badge/Arch-MVVM%2BCubit-orange?style=flat-square)
-![Dio](https://img.shields.io/badge/Network-Dio-764ABC?style=flat-square)
-
-- Clean Architecture with Dio network layer
-- Image caching for enhanced performance
-- Smooth animations & Hero transitions
-- Responsive UI for a premium reading experience
+- **Platform-Wide Technical Direction:** Co-founded the product and lead overall architecture decisions across database schema design (`PostgreSQL`), service boundaries (`ASP.NET Core` core source of truth + `SignalR` + `NestJS` engagement layer), web (`Next.js`), and client apps.
+- **Hands-On Mobile & Desktop Ownership:** Directly architecting and building the offline-resilient **Flutter Desktop POS** and fast, role-based **Mobile Ops applications** with bilingual (`Cairo` / `Inter`) RTL/LTR UX from day one.
+- **Multi-Tenant & Role-Scoped Security:** Designed clean multi-branch boundaries, role permissions (`Owner`, `Manager`, `Cashier`, `Worker`), JWT/Refresh token lifecycles, and live sync from QR menus to floor operations.
 
 </td>
 </tr>
 
 <tr>
-<td width="50%" valign="top">
+<td width="84" align="center" valign="top">
+  <br/>
+  <strong>🎓</strong>
+</td>
+<td valign="top">
 
-### 🎓 Student Information System — Desktop
-![Flutter](https://img.shields.io/badge/Flutter-Desktop-02569B?style=flat-square&logo=flutter)
-![MVVM](https://img.shields.io/badge/Arch-MVVM%2BCubit-orange?style=flat-square)
-![Score](https://img.shields.io/badge/Code_Quality-95%2B-brightgreen?style=flat-square)
+### 2. StudySync — Smart Academic Ecosystem & Hybrid AI Advisor
+**Ecosystem:** `Flutter App & Python RAG Backend (Private Repositories)`  
+![Flutter](https://img.shields.io/badge/Flutter-Android-15171E?style=flat-square&logo=flutter&logoColor=F5A642)
+![State](https://img.shields.io/badge/State-BLoC_%2F_Cubit_%2B_GetIt_%2B_Dartz-15171E?style=flat-square)
+![Python](https://img.shields.io/badge/AI_%26_RAG-Python_%7C_ChromaDB_%7C_BM25-15171E?style=flat-square&logo=python&logoColor=E58A2B)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-GitHub_Actions-15171E?style=flat-square&logo=githubactions&logoColor=F5A642)
 
-- Manages 500+ student records with custom file-based storage
-- Interactive analytics dashboard with real-time stats
-- Full CRUD operations + data export
-- **95+ code quality score** via MVVM + Cubit
+University companion platform tailored for **Suez Canal University (SCU)** students with full **Arabic (RTL) / English (LTR)** localization and custom semantic design tokens.
+
+- **On-Device Hybrid Academic Advisor:** Deterministic academic bylaw rule engine (credit caps, multi-prerequisite exceptions, graduation co-requisites), timetable clash detector, and Bayesian post-exam course/instructor rating engine.
+- **Bilingual Lecture RAG Architecture:** CPU-friendly Python pipeline ingesting `.pdf`/`.pptx`/`.md` lectures with hybrid **ChromaDB (ONNX) + BM25** retrieval, page citations, SSE streaming, and quiz/flashcard generation.
+- **Engineering Rigor & DevOps:** Functional error mapping (`Either<Failure, T>`), automated `flutter_test` suites, QR attendance (`mobile_scanner`), course media vault, and a 3-branch CI/CD pipeline (`development` → `test` → `main`) building Split-ABI APKs, Universal APK, and AAB releases.
 
 </td>
-<td width="50%" valign="top">
+</tr>
 
-### 👗 Open Fashion — E-Store
-![Flutter](https://img.shields.io/badge/Flutter-Mobile-02569B?style=flat-square&logo=flutter)
-![Provider](https://img.shields.io/badge/State-Provider-48CAE4?style=flat-square)
-![Figma](https://img.shields.io/badge/Design-Figma-F24E1E?style=flat-square)
+<tr>
+<td width="84" align="center" valign="top">
+  <img src="https://raw.githubusercontent.com/Ibrahim-Nasser0/islamic_app/main/assets/images/app_logo.png" width="68" height="68" alt="Zad Al-Muslim logo" />
+</td>
+<td valign="top">
 
-- Pixel-perfect UI from Figma designs
-- High-performance reusable custom widgets
-- Smooth animations for a premium UX
-- State managed with Provider
+### 3. Zad Al-Muslim (زاد المسلم) — Offline-First Companion & Web Ecosystem
+**Ecosystem:** **[Flutter App (`islamic_app`)](https://github.com/Ibrahim-Nasser0/islamic_app)** · **[Landing & Admin Web (`islamic_app_landing`)](https://github.com/Ibrahim-Nasser0/islamic_app_landing)** · **[Open APIs (`Islamic-APIs`)](https://github.com/Ibrahim-Nasser0/Islamic-APIs)**  
+![Flutter](https://img.shields.io/badge/Flutter-Android_%26_iOS-15171E?style=flat-square&logo=flutter&logoColor=F5A642)
+![Architecture](https://img.shields.io/badge/Arch-Clean_Architecture_%7C_MVVM-15171E?style=flat-square)
+![Drift](https://img.shields.io/badge/Storage-Drift_SQLite-15171E?style=flat-square&logo=sqlite&logoColor=E58A2B)
+![Next.js](https://img.shields.io/badge/Web-Next.js_16_%2B_Supabase-15171E?style=flat-square&logo=nextdotjs&logoColor=F3F4F6)
+
+Ad-free, zero-tracking Islamic companion built with **Flutter**, **Clean Architecture + BLoC/Cubit**, and local **Drift SQLite** persistence for complete offline reliability.
+
+- **Offline Prayer, Quran & Daily Wird Modules:** Local astronomical prayer/Qibla computation (`adhan`), Uthmani Mushaf reader with search/bookmarks, sequential daily Wird tracker (`DailyWirdCubit`), and lockscreen Adhan/Azkar alert support.
+- **Structured Local Data & Clean Localization:** Powered by **Drift SQLite** migrations and offline audio assets while preserving authentic Arabic Quran and Azkar texts across both Arabic and English modes.
+- **Companion Web Portal:** Paired with a bilingual **Next.js 16 + Tailwind v4 + Supabase** landing portal, smart APK router, and maintainer dashboard.
 
 </td>
 </tr>
@@ -168,69 +94,110 @@ class IbrahimNasser extends FlutterDeveloper {
 
 ---
 
-## 📊 GitHub Stats
+## Additional Engineering Work
 
-<p align="center">
-<table align="center">
-<tr>
-<td width="50%" align="center">
-  <img src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=Ibrahim-Nasser0&theme=react&show_icons=true&count_private=true&hide_border=true" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ibrahim-Nasser0&theme=react&hide_border=true" />
-</td>
-<td width="50%" align="center">
-  <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=Ibrahim-Nasser0&theme=react&hide_border=true&no-bg=true&no-frame=true&langs_count=10"/>
-</td>
-</tr>
-</table>
-</p>
+| System | Platforms | Links & Architecture Summary |
+|---|---|---|
+| **Donation Management Ecosystem** | Android · Windows · Backend | **[Mobile](https://github.com/Ibrahim-Nasser0/donation_management_system_mobile)** · **[Desktop/Multi](https://github.com/Ibrahim-Nasser0/donation_management_system)** · **[C# Backend](https://github.com/Ibrahim-Nasser0/Donatation-Management-backend)** — Clean Architecture, `BLoC/Cubit`, `Dio`, Lottie & donor impact scoring. |
+| **Student Information System** | Windows Desktop | **[Repository](https://github.com/Ibrahim-Nasser0/student_info_system)** — `MVVM + Cubit` desktop dashboard managing 500+ student records, analytics, CRUD, and export. |
+
+---
+
+## GitHub Analytics & Engineering Metrics
 
 <div align="center">
-  <img width="84%" src="https://github-profile-trophy.vercel.app/?username=Ibrahim-Nasser0&theme=react&row=1&column=7&margin-h=15&margin-w=5&no-bg=true" />
+
+<table>
+<tr>
+  <td width="50%" align="center">
+    <img src="https://github-stats-extended.vercel.app/api?username=Ibrahim-Nasser0&show_icons=true&hide_border=true&bg_color=15171E&title_color=E58A2B&icon_color=F5A642&text_color=F3F4F6" width="100%" alt="GitHub Stats" />
+  </td>
+  <td width="50%" align="center">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ibrahim-Nasser0&layout=compact&langs_count=8&hide_border=true&bg_color=15171E&title_color=E58A2B&text_color=F3F4F6" width="100%" alt="Top Languages" />
+  </td>
+</tr>
+<tr>
+  <td width="50%" align="center">
+    <img src="https://streak-stats.demolab.com/?user=Ibrahim-Nasser0&hide_border=true&background=15171E&ring=E58A2B&fire=F5A642&currStreakLabel=E58A2B&currStreakNum=F3F4F6&sideNums=F3F4F6&sideLabels=9CA3AF&dates=9CA3AF" width="100%" alt="GitHub Streak" />
+  </td>
+  <td width="50%" align="center">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ibrahim-Nasser0&theme=gruvbox&utcOffset=2" width="100%" alt="Productive Coding Hours" />
+  </td>
+</tr>
+<tr>
+  <td colspan="2" align="center">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ibrahim-Nasser0&theme=gruvbox" width="100%" alt="Profile Contribution Graph" />
+  </td>
+</tr>
+</table>
+
 </div>
 
 ---
 
-## 🎓 Certifications
+## Core Tech Stack
 
-| Certificate | Platform |
-|---|---|
-| Deep Dive into Clean Architecture in Flutter | Udemy |
-| Advanced Flutter Course: BLoC and MVVM Pattern | Udemy |
-| Sprints × Microsoft Summer Camp: Mobile Development | Sprints |
-| Sprints × Microsoft Summer Camp: UI/UX Design | Sprints |
-| Mobile App Development with Flutter (81.5 hrs) | Udemy |
-| Mobile App Development Training | Creativa Innovation Hub |
-| Database Systems (SQL, NoSQL, MongoDB) | Manara |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Cross-Platform & UI**  
+![Flutter](https://img.shields.io/badge/Flutter-15171E?style=flat-square&logo=flutter&logoColor=F5A642)
+![Dart](https://img.shields.io/badge/Dart-15171E?style=flat-square&logo=dart&logoColor=E58A2B)
+![Android](https://img.shields.io/badge/Android-15171E?style=flat-square&logo=android&logoColor=F5A642)
+![Windows](https://img.shields.io/badge/Windows_Desktop-15171E?style=flat-square&logo=windows&logoColor=E58A2B)
+![Next.js](https://img.shields.io/badge/Next.js-15171E?style=flat-square&logo=nextdotjs&logoColor=F3F4F6)
+
+**Architecture, State & Testing**  
+![BLoC](https://img.shields.io/badge/BLoC_%2F_Cubit-15171E?style=flat-square&logo=dart&logoColor=F5A642)
+![Clean Arch](https://img.shields.io/badge/Clean_Architecture-15171E?style=flat-square&labelColor=15171E&color=E58A2B)
+![GetIt](https://img.shields.io/badge/GetIt_DI-15171E?style=flat-square)
+![Dartz](https://img.shields.io/badge/Dartz_(Either)-15171E?style=flat-square)
+![Tests](https://img.shields.io/badge/Unit_%26_Widget_Tests-15171E?style=flat-square&logo=flutter&logoColor=E58A2B)
+
+</td>
+<td width="50%" valign="top">
+
+**Data, APIs & Real-Time**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15171E?style=flat-square&logo=postgresql&logoColor=F5A642)
+![Drift](https://img.shields.io/badge/Drift_SQLite-15171E?style=flat-square&logo=sqlite&logoColor=E58A2B)
+![SignalR](https://img.shields.io/badge/SignalR-15171E?style=flat-square)
+![Dio](https://img.shields.io/badge/Dio_%26_REST-15171E?style=flat-square)
+![Supabase](https://img.shields.io/badge/Supabase-15171E?style=flat-square&logo=supabase&logoColor=F5A642)
+![SQL Server](https://img.shields.io/badge/SQL_Server-15171E?style=flat-square&logo=microsoftsqlserver&logoColor=E58A2B)
+
+**Backend, AI, Languages & DevOps**  
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-15171E?style=flat-square&logo=githubactions&logoColor=F5A642)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-15171E?style=flat-square&logo=dotnet&logoColor=E58A2B)
+![Python](https://img.shields.io/badge/Python-15171E?style=flat-square&logo=python&logoColor=F5A642)
+![C#](https://img.shields.io/badge/C%23-15171E?style=flat-square&logo=csharp&logoColor=E58A2B)
+![C++](https://img.shields.io/badge/C++-15171E?style=flat-square&logo=cplusplus&logoColor=F3F4F6)
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🌍 Languages
+## Certifications & Training
 
-![Arabic](https://img.shields.io/badge/Arabic-Native-green?style=for-the-badge)
-![English](https://img.shields.io/badge/English-Professional_Working_Proficiency-blue?style=for-the-badge)
+| Program | Focus | Issuer |
+|---|---|---|
+| **Deep Dive into Clean Architecture in Flutter** | Modularity, UseCases, Functional Failures | Udemy |
+| **Advanced Flutter: BLoC and MVVM Pattern** | Scalable State & UI Separation | Udemy |
+| **Mobile App Development with Flutter (81.5 hrs)** | Dart, Cross-Platform Apps, REST APIs | Udemy |
+| **Sprints × Microsoft Summer Camp** | Mobile Development & UI/UX Design | Sprints |
+| **Mobile App Development Training** | End-to-End App Delivery | Creativa Innovation Hub |
+| **Database Systems** | Relational SQL, NoSQL & MongoDB | Manara |
 
 ---
 
 <div align="center">
 
-<div align="center">
+*"Clean architecture isn't about more files — it's about making change predictable."*
 
-```dart
-void liveLife() {
-                if (!isAlive)return; // Base case
-
-  eat();
-  sleep();
-  coffee();
-                code(); // Flutter 💙
-
-  liveLife(); 
-}
-```
-
-![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=Ibrahim-Nasser0.Ibrahim-Nasser0)
-
-**"Code is where engineering meets art"**
+![Arabic](https://img.shields.io/badge/Arabic-Native-15171E?style=flat-square&color=E58A2B)
+![English](https://img.shields.io/badge/English-Professional_Working_Proficiency-15171E?style=flat-square&color=F5A642)
+![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=Ibrahim-Nasser0.Ibrahim-Nasser0&left_color=%2315171E&right_color=%23E58A2B)
 
 </div>
