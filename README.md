@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=26&pause=1400&color=E58A2B&center=true&vCenter=true&width=920&lines=Ibrahim+Nasser+%E2%80%94+Software+%26+Flutter+Engineer;Co-Founder+%26+Technical+Lead+%40+Mot7km;System+Architecture+%E2%80%A2+Clean+Architecture+%E2%80%A2+CI%2FCD)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=26&pause=1400&color=E58A2B&center=true&vCenter=true&width=920&lines=Ibrahim+Nasser+%E2%80%94+Software+%26+Flutter+Engineer;Co-Founder+%26+Technical+Lead+%40+Mot7km;Clean+Architecture+%E2%80%A2+BLoC+%2F+Cubit+%E2%80%A2+CI%2FCD)](https://git.io/typing-svg)
 
 **Computer Science @ Suez Canal University (2027) · Ismailia, Egypt**
 
@@ -17,11 +17,11 @@
 
 ---
 
-> **Flutter & Cross-Platform Software Engineer** focused on **end-to-end system architecture** and shipping **offline-first Mobile & Desktop products**. Co-founder leading full-stack technical direction across backend, databases, web, and client applications, with deep hands-on mastery in **Clean Architecture (`BLoC/Cubit`, `get_it`, `dartz`)**, **SQLite / Drift**, and **GitHub Actions CI/CD**.
+> **Flutter & Cross-Platform Software Engineer** focused on shipping **clean, offline-first Mobile & Desktop products**. Co-founder guiding product and technical direction at **Mot7km** across Mobile, Desktop POS, Web, and Backend integration, with strong hands-on focus in **Clean Architecture (`BLoC/Cubit`, `get_it`, `dartz`)**, **SQLite / Drift**, and **GitHub Actions CI/CD**.
 
 ---
 
-## Flagship Systems
+## Flagship Projects
 
 <table>
 <tr>
@@ -31,7 +31,7 @@
 <td valign="top">
 
 ### 1. Mot7km (متحكم) — Multi-Tenant F&B SaaS Platform
-**Role:** `Co-Founder & Technical Lead (System Architecture & Client Engineering)` · `Proprietary (Active)`  
+**Role:** `Co-Founder & Technical Lead (Cross-Stack Decisions & Flutter Apps)` · `Proprietary (Active)`  
 ![Flutter](https://img.shields.io/badge/Flutter-Mobile_%26_Desktop_POS-15171E?style=flat-square&logo=flutter&logoColor=F5A642)
 ![Backend](https://img.shields.io/badge/Backend-ASP.NET_Core_%2B_NestJS_%2B_SignalR-15171E?style=flat-square&logo=dotnet&logoColor=E58A2B)
 ![Web](https://img.shields.io/badge/Web-Next.js_%2B_TypeScript-15171E?style=flat-square&logo=nextdotjs&logoColor=F3F4F6)
@@ -39,9 +39,9 @@
 
 Multi-sided restaurant and café control ecosystem uniting an owner web dashboard, customer QR digital menu, and cross-platform operations apps into one connected platform.
 
-- **Platform-Wide Technical Direction:** Co-founded the product and lead overall architecture decisions across database schema design (`PostgreSQL`), service boundaries (`ASP.NET Core` core source of truth + `SignalR` + `NestJS` engagement layer), web (`Next.js`), and client apps.
-- **Hands-On Mobile & Desktop Ownership:** Directly architecting and building the offline-resilient **Flutter Desktop POS** and fast, role-based **Mobile Ops applications** with bilingual (`Cairo` / `Inter`) RTL/LTR UX from day one.
-- **Multi-Tenant & Role-Scoped Security:** Designed clean multi-branch boundaries, role permissions (`Owner`, `Manager`, `Cashier`, `Worker`), JWT/Refresh token lifecycles, and live sync from QR menus to floor operations.
+- **Cross-Team Technical Leadership:** Co-founded the product and coordinate technical decisions across the team — aligning `PostgreSQL` data flows, `ASP.NET Core` / `NestJS` API contracts, `Next.js` dashboards, and client applications.
+- **Hands-On Mobile & Desktop Engineering:** Directly designing and building the offline-resilient **Flutter Desktop POS** and fast, role-based **Mobile Ops apps** with bilingual (`Cairo` / `Inter`) RTL/LTR UX from day one.
+- **Multi-Branch & Role-Scoped Flows:** Structured branch-level isolation, role permissions (`Owner`, `Manager`, `Cashier`, `Worker`), JWT/Refresh token handling, and real-time sync from QR menus to floor operations.
 
 </td>
 </tr>
@@ -96,7 +96,7 @@ Ad-free, zero-tracking Islamic companion built with **Flutter**, **Clean Archite
 
 ## Additional Engineering Work
 
-| System | Platforms | Links & Architecture Summary |
+| Project | Platforms | Links & Architecture Summary |
 |---|---|---|
 | **Donation Management Ecosystem** | Android · Windows · Backend | **[Mobile](https://github.com/Ibrahim-Nasser0/donation_management_system_mobile)** · **[Desktop/Multi](https://github.com/Ibrahim-Nasser0/donation_management_system)** · **[C# Backend](https://github.com/Ibrahim-Nasser0/Donatation-Management-backend)** — Clean Architecture, `BLoC/Cubit`, `Dio`, Lottie & donor impact scoring. |
 | **Student Information System** | Windows Desktop | **[Repository](https://github.com/Ibrahim-Nasser0/student_info_system)** — `MVVM + Cubit` desktop dashboard managing 500+ student records, analytics, CRUD, and export. |
