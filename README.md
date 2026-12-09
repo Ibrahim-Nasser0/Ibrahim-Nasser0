@@ -2,6 +2,8 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=26&pause=1400&color=E58A2B&center=true&vCenter=true&width=920&lines=Ibrahim+Nasser+%E2%80%94+Software+%26+Flutter+Engineer;Co-Founder+%26+Technical+Lead+%40+Mot7km;Clean+Architecture+%E2%80%A2+BLoC+%2F+Cubit+%E2%80%A2+CI%2FCD)](https://git.io/typing-svg)
 
+<img src="./assets/banner.svg" alt="Ibrahim Nasser — Software & Flutter Engineer" width="100%" />
+
 **Computer Science @ Suez Canal University (2027) · Ismailia, Egypt**
 
 `Co-Founder & Technical Lead @ Mot7km` · `Builder @ StudySync` · `Author @ Zad Al-Muslim`
